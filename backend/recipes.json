@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Pasta Alfredo",
+    "cuisine": "Italian",
+    "difficulty": "Easy",
+    "prep_time": 25,
+    "rating": 4.5,
+    "preparation": "Boil pasta. Melt butter, add cream, mix in parmesan. Combine with pasta."
+  },
+  {
+    "id": 2,
+    "name": "Fried Rice",
+    "cuisine": "Chinese",
+    "difficulty": "Medium",
+    "prep_time": 30,
+    "rating": 4.2,
+    "preparation": "Cook rice. Stir-fry vegetables and eggs. Add rice and soy sauce. Mix well."
+  },
+  {
+    "id": 3,
+    "name": "Chicken Curry",
+    "cuisine": "Indian",
+    "difficulty": "Medium",
+    "prep_time": 40,
+    "rating": 4.6,
+    "preparation": "Saute onions and spices. Add chicken. Pour in tomato puree and simmer."
+  },
+  {
+    "id": 4,
+    "name": "Beef Tacos",
+    "cuisine": "Mexican",
+    "difficulty": "Easy",
+    "prep_time": 20,
+    "rating": 4.3,
+    "preparation": "Cook minced beef with spices. Fill taco shells with beef, lettuce, and cheese."
+  },
+  {
+    "id": 5,
+    "name": "Sushi Rolls",
+    "cuisine": "Japanese",
+    "difficulty": "Hard",
+    "prep_time": 50,
+    "rating": 4.8,
+    "preparation": "Prepare sushi rice. Place rice and fillings on seaweed. Roll tightly and slice."
+  },
+  {
+    "id": 6,
+    "name": "Shakshuka",
+    "cuisine": "Middle Eastern",
+    "difficulty": "Medium",
+    "prep_time": 35,
+    "rating": 4.4,
+    "preparation": "Saute onions and peppers. Add tomatoes and spices. Crack eggs on top and cook."
+  },
+  {
+    "id": 7,
+    "name": "Pad Thai",
+    "cuisine": "Thai",
+    "difficulty": "Medium",
+    "prep_time": 30,
+    "rating": 4.5,
+    "preparation": "Cook rice noodles. Stir-fry tofu/shrimp with sauce and vegetables. Mix with noodles."
+  },
+  {
+    "id": 8,
+    "name": "Quiche Lorraine",
+    "cuisine": "French",
+    "difficulty": "Hard",
+    "prep_time": 60,
+    "rating": 4.2,
+    "preparation": "Prepare pastry. Mix eggs, cream, bacon, cheese. Bake until golden."
+  },
+  {
+    "id": 9,
+    "name": "Greek Salad",
+    "cuisine": "Greek",
+    "difficulty": "Easy",
+    "prep_time": 15,
+    "rating": 4.1,
+    "preparation": "Chop vegetables. Add olives and feta. Drizzle olive oil and lemon juice."
+  },
+  {
+    "id": 10,
+    "name": "Ramen Noodles",
+    "cuisine": "Japanese",
+    "difficulty": "Medium",
+    "prep_time": 45,
+    "rating": 4.7,
+    "preparation": "Prepare broth. Cook noodles. Add toppings and pour broth."
+  },
+  {
+    "id": 11,
+    "name": "Veggie Burger",
+    "cuisine": "American",
+    "difficulty": "Medium",
+    "prep_time": 35,
+    "rating": 4.3,
+    "preparation": "Prepare patty from beans/vegetables. Grill and assemble with buns and toppings."
+  },
+  {
+    "id": 12,
+    "name": "Tom Yum Soup",
+    "cuisine": "Thai",
+    "difficulty": "Hard",
+    "prep_time": 40,
+    "rating": 4.6,
+    "preparation": "Boil lemongrass and lime leaves. Add shrimp and mushrooms. Season with fish sauce."
+  },
+  {
+    "id": 13,
+    "name": "Lasagna",
+    "cuisine": "Italian",
+    "difficulty": "Hard",
+    "prep_time": 70,
+    "rating": 4.8,
+    "preparation": "Layer pasta, meat sauce, and cheese. Bake until golden and bubbly."
+  },
+  {
+    "id": 14,
+    "name": "Butter Chicken",
+    "cuisine": "Indian",
+    "difficulty": "Medium",
+    "prep_time": 50,
+    "rating": 4.7,
+    "preparation": "Cook chicken with spices. Add butter, cream, and tomato sauce. Simmer."
+  },
+  {
+    "id": 15,
+    "name": "Falafel Wrap",
+    "cuisine": "Middle Eastern",
+    "difficulty": "Easy",
+    "prep_time": 25,
+    "rating": 4.2,
+    "preparation": "Prepare falafel. Fry until golden. Wrap with vegetables and sauce."
+  },
+  {
+    "id": 16,
+    "name": "Paella",
+    "cuisine": "Spanish",
+    "difficulty": "Hard",
+    "prep_time": 60,
+    "rating": 4.6,
+    "preparation": "Cook rice with saffron. Add seafood, chicken, and vegetables. Simmer until done."
+  },
+  {
+    "id": 17,
+    "name": "Caesar Salad",
+    "cuisine": "American",
+    "difficulty": "Easy",
+    "prep_time": 20,
+    "rating": 4.1,
+    "preparation": "Mix lettuce, croutons, parmesan. Toss with Caesar dressing."
+  },
+  {
+    "id": 18,
+    "name": "Beef Stroganoff",
+    "cuisine": "Russian",
+    "difficulty": "Medium",
+    "prep_time": 45,
+    "rating": 4.5,
+    "preparation": "Cook beef strips. Add mushrooms, onions, and sour cream. Serve with noodles."
+  },
+  {
+    "id": 19,
+    "name": "Chili Con Carne",
+    "cuisine": "Mexican",
+    "difficulty": "Medium",
+    "prep_time": 50,
+    "rating": 4.4,
+    "preparation": "Cook minced beef with beans, tomatoes, and chili spices. Simmer."
+  },
+  {
+    "id": 20,
+    "name": "Miso Soup",
+    "cuisine": "Japanese",
+    "difficulty": "Easy",
+    "prep_time": 15,
+    "rating": 4.0,
+    "preparation": "Boil dashi broth. Add miso paste, tofu, and seaweed. Serve hot."
+  }
+]
